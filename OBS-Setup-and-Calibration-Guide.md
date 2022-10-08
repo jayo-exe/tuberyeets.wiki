@@ -1,5 +1,5 @@
 ## Authorizing the TuberYeets BRIDGE Application
-The main TuberYeets Application is balled the BBRIDGE, because it servers as a bridge between the TuberYeets Overlay, the VTube Studio API, and Crowd Control. Whenever you start TuberYeets, VTube studio will ask you to approve the connection to the TuberYeets API:
+The main TuberYeets Application is called the BRIDGE, because it servers as a bridge between the TuberYeets Overlay, the VTube Studio API, and Crowd Control. Whenever you start TuberYeets, VTube studio will ask you to approve the connection to the TuberYeets API:
 ![TuberYeets BRIDGE Auth](https://i.gyazo.com/0022b92fc80a9d57b79128749560fd88.png)
 
 The TuberYeets BRIDGE uses this API Connection to gather information such as a list of Hotkeys and Expressions (so you can select these when setting up your Crowd Control triggers).  When handing an action from Crowd Control this API connection will also be used to activate and decativate Hotkeys and Expressions on your model.
@@ -7,7 +7,7 @@ The TuberYeets BRIDGE uses this API Connection to gather information such as a l
 At this time, TuberYeets does not save a copy of the authorization received from VTube Studio.  This means that every time the application starts, you'll need to authorize it within VTube Studio.
 
 ## Setting up the TuberYeets BONKER Overlay
-The TuberYeets BONKER Overlay is what we use to visually display thrown objects in OBS.  This is accomplished through a Browser Source.  Once you've set up the BRIDGE as described above, the status bar on the bottom of the window should read "Connecting to Browser Source".  If you visit the "Calibrate" Tab, you'll be provided with the URL of the overlay file to add as a browser source in OBS: ![Browser Source URL is displayed in the Calibrate tab](https://i.gyazo.com/0640a0655d75fea1338d787af058ff2c.png)
+The TuberYeets BONKER Overlay is what we use to visually display thrown objects and play sounds in OBS.  This is accomplished through a Browser Source.  Once you've set up the BRIDGE as described above, the status bar on the bottom of the window should read "Connecting to Browser Source".  If you visit the "Calibrate" Tab, you'll be provided with the URL of the overlay file to add as a browser source in OBS: ![Browser Source URL is displayed in the Calibrate tab](https://i.gyazo.com/0640a0655d75fea1338d787af058ff2c.png)
 
 Open OBS and add a new Browser Source using the URL Provided.  It is important that you do not check the "Local File" box (even though this file exists on your machine).  You should also set this source to the **same dimensions as your VTube Studio Window**.  This will be explained in the "Calibrating the Overlay" section below.  Here's an example of what a proper setup for this Browser Source might look like in OBS: ![Browser Source settings screen](https://i.gyazo.com/089583d58bcbefc23d335da63bdc26fb.png)
 
