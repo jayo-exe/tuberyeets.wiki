@@ -3,7 +3,7 @@ TuberYeets stores these collections of assets separately for each Crowd Control-
 
 ## Sounds
 
-![the "Sounds" section of TuberYeets] (https://github.com/jayo-exe/tuberyeets/assets/112520757/90b6036e-f83c-412a-b7f1-65192df00212)
+![the "Sounds" section of TuberYeets](https://github.com/jayo-exe/tuberyeets/assets/112520757/90b6036e-f83c-412a-b7f1-65192df00212)
 
 Sounds are exactly what they seem -- sound files that can be used by the overlay.  TuberYeets supports most audio formats that are also supported in common browsers (since it will be played through a Browser Source), and the in-app volume for each sound is individually controllable.
 
