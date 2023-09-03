@@ -46,9 +46,13 @@ Importing sounds, adjusting volume and setting default sounds
 
 Importing items and adjusting properties
 
+(coming soon)
+
 ### Working with Item Groups
 
 Creating an item group, selecting items and sounds for inclusion, and adjusting settings
+
+(coming soon)
 
 ## Triggers
 
@@ -56,6 +60,10 @@ Creating an item group, selecting items and sounds for inclusion, and adjusting 
 
 Creating a simple trigger for an "instant" Crowd Control effect
 
+(coming soon)
+
 ### Advanced Triggers and Stacks
 
 Creating a complex trigger for a "timed" Crowd Control effect using different scripts, and a brief explanation of concurrency handling
+
+(coming soon)
